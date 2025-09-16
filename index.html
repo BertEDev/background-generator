@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Generator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body id="body">
+    <h1>Background Generator</h1>
+    <div class="colors">
+      <input type="color" name="left-color" id="left-color" value="#a2b4c3"
+        onchange="updateBackground()">
+      <input type="color" name="right-color" id="right-color" value="#ff14f3"
+        onchange="updateBackground()">
+    </div>
+    <h3>CSS Background</h3>
+    <p id="color-css"></p>
+    <script src="script.js"></script>
+  </body>
+</html>
